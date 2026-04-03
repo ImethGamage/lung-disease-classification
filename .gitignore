@@ -1,0 +1,18 @@
+# Environments
+backend/venv/
+backend/__pycache__/
+*.pyc
+
+# Node
+frontend/node_modules/
+frontend/dist/
+
+# Env vars
+.env
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Nested repos
+lungDiseaseDitection/
